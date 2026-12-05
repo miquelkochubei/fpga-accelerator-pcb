@@ -41,7 +41,7 @@ Each 3.3V rail has its own LT1763 LDO, and the FPGA switches it on or off throug
 
 The board carries an ESP32-C6-MINI-1 Wi-Fi/BLE module and a header for an OV5640 camera module. Six IM73D122 PDM MEMS microphones sit on the bottom side. It also has a buzzer and four push buttons.
 
-## Boards from JLCPCB
+## Assembled Boards
 
 Top and bottom sides as delivered by JLCPCB, before the connectors were soldered.
 
