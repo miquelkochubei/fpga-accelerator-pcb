@@ -17,7 +17,7 @@ Full schematic: [Shield_Schematic_REV1.pdf](Shield_Schematic_REV1.pdf)
 | Host board | Digilent Arty A7-100T (Artix-7) |
 | PCB | 4 layers |
 | Components | 124 |
-| Assembly | Both sides, assembled at JLCPCB |
+| Assembly | Both sides |
 | Power input | USB-C |
 | Status | REV1, bring-up complete |
 
