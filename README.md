@@ -45,17 +45,17 @@ The board carries an ESP32-C6-MINI-1 Wi-Fi/BLE module and a header for an OV5640
 
 Top and bottom sides as delivered by JLCPCB, before the connectors were soldered.
 
-![Shield top side as delivered by JLCPCB](images/Board_Top.jpg)
+![Shield top side as delivered by JLCPCB](pcb_top.jpg)
 
-![Shield bottom side as delivered by JLCPCB](images/Board_Bottom.jpg)
+![Shield bottom side as delivered by JLCPCB](pcb_buttom.jpg)
 
 ## PCB Layout
 
-![PCB layout](images/PCB_Layout.png)
+![PCB layout](PCB_Layout.png)
 
 ## 3D view
 
-![3D view](images/PCB_3D.png)
+![3D view](3D_model.png)
 
 ## The project
 
