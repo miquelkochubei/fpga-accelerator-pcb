@@ -2,7 +2,7 @@
 
 A 4-layer sensor shield for the Arty A7-100T FPGA board, designed in KiCad. It is the hardware of our B.Sc. final project, which runs face and drone detection on live camera video on an Artix-7 FPGA.
 
-<img src="Board_Top.png" alt="Assembled shield on the Arty A7, top side" width="600">
+<img src="Board_on_FPGA.png" alt="Assembled shield on the Arty A7, top side" width="600">
 
 Drone detection demo video: [youtu.be/dLib91150pU](https://youtu.be/dLib91150pU)
 
