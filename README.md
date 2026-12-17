@@ -2,7 +2,7 @@
 
 A 4-layer sensor shield for the Arty A7-100T FPGA board, designed in KiCad. It is the hardware of our B.Sc. final project, which runs face and drone detection on live camera video on an Artix-7 FPGA.
 
-<img src="Board_on_FPGA.png" alt="Assembled shield on the Arty A7, top side" width="600">
+<img src="pcb_images/Board_on_FPGA.png" alt="Assembled shield on the Arty A7, top side" width="600">
 
 Drone detection demo video: [youtu.be/dLib91150pU](https://youtu.be/dLib91150pU)
 
@@ -45,17 +45,17 @@ The board carries an ESP32-C6-MINI-1 Wi-Fi/BLE module and a header for an OV5640
 
 Top and bottom sides as delivered by JLCPCB, before the connectors were soldered.
 
-![Shield top side as delivered by JLCPCB](pcb_top.jpg)
+![Shield top side as delivered by JLCPCB](pcb_images/pcb_top.jpg)
 
-![Shield bottom side as delivered by JLCPCB](pcb_buttom.jpg)
+![Shield bottom side as delivered by JLCPCB](pcb_images/pcb_buttom.jpg)
 
 ## PCB Layout
 
-![PCB layout](PCB_Layout.png)
+![PCB layout](pcb_images/PCB_Layout.png)
 
 ## 3D view
 
-![3D view](3D_model.png)
+![3D view](pcb_images/3D_model.png)
 
 ## The project
 
